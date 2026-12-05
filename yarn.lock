@@ -13170,7 +13170,7 @@ __metadata:
     source-map-support: "npm:0.5.21"
     ts-node: "npm:10.9.2"
     typescript: "npm:6.0.3"
-    undici-types: "npm:8.14.0"
+    undici-types: "npm:8.14.1"
   languageName: unknown
   linkType: soft
 
@@ -16318,10 +16318,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici-types@npm:8.14.0":
-  version: 8.14.0
-  resolution: "undici-types@npm:8.14.0"
-  checksum: 10/5b3a32cd03f415a0a8e65788913b6639a8f8319d61123d4c2e087e40aed1654940e9463e1dd930d2ddbfbe835de401a53b75f488f50637f7209dcfb0f5cdcebc
+"undici-types@npm:8.14.1":
+  version: 8.14.1
+  resolution: "undici-types@npm:8.14.1"
+  checksum: 10/8ac01cbdd17a20433a6695d3ff9287b23816d0ea4f68d03e363310517585f28a9bf0a26781eafde5898329a55b657cf5e6ce0f3787da42375a3316e7926d0ab2
   languageName: node
   linkType: hard
 
