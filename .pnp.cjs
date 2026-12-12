@@ -54,7 +54,7 @@ const RAW_RUNTIME_STATE =
           ["dotenv", "npm:18.0.10"],\
           ["eslint", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:10.16.0"],\
           ["eslint-plugin-import", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:2.32.0"],\
-          ["eslint-plugin-jsdoc", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:65.6.3"],\
+          ["eslint-plugin-jsdoc", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:65.8.0"],\
           ["eslint-plugin-unused-imports", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:4.4.1"],\
           ["globals", "npm:17.15.0"],\
           ["jiti", "npm:2.7.0"],\
@@ -5695,15 +5695,15 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:1.2.4", {\
-        "packageLocation": "./.yarn/cache/@es-joy-jsdoccomment-npm-1.2.4-6f3ca02dd4-b60acf47c6.zip/node_modules/@es-joy/jsdoccomment/",\
+      ["npm:1.2.7", {\
+        "packageLocation": "./.yarn/cache/@es-joy-jsdoccomment-npm-1.2.7-9a2455263b-1a79820e62.zip/node_modules/@es-joy/jsdoccomment/",\
         "packageDependencies": [\
-          ["@es-joy/jsdoccomment", "npm:1.2.4"],\
+          ["@es-joy/jsdoccomment", "npm:1.2.7"],\
           ["@types/estree", "npm:1.0.11"],\
           ["@typescript-eslint/types", "npm:8.74.0"],\
           ["comment-parser", "npm:1.4.11"],\
           ["esquery", "npm:1.7.0"],\
-          ["jsdoc-type-pratt-parser", "npm:9.5.0"]\
+          ["jsdoc-type-pratt-parser", "npm:9.5.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -12213,18 +12213,18 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["eslint-plugin-jsdoc", [\
-      ["npm:65.6.3", {\
-        "packageLocation": "./.yarn/cache/eslint-plugin-jsdoc-npm-65.6.3-ce26d389a4-33dc973be6.zip/node_modules/eslint-plugin-jsdoc/",\
+      ["npm:65.8.0", {\
+        "packageLocation": "./.yarn/cache/eslint-plugin-jsdoc-npm-65.8.0-32df6abeb9-57a40ee0a9.zip/node_modules/eslint-plugin-jsdoc/",\
         "packageDependencies": [\
-          ["eslint-plugin-jsdoc", "npm:65.6.3"]\
+          ["eslint-plugin-jsdoc", "npm:65.8.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:65.6.3", {\
-        "packageLocation": "./.yarn/__virtual__/eslint-plugin-jsdoc-virtual-3414026cc0/0/cache/eslint-plugin-jsdoc-npm-65.6.3-ce26d389a4-33dc973be6.zip/node_modules/eslint-plugin-jsdoc/",\
+      ["virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:65.8.0", {\
+        "packageLocation": "./.yarn/__virtual__/eslint-plugin-jsdoc-virtual-f2967bf68c/0/cache/eslint-plugin-jsdoc-npm-65.8.0-32df6abeb9-57a40ee0a9.zip/node_modules/eslint-plugin-jsdoc/",\
         "packageDependencies": [\
           ["@es-joy/escodegen", "npm:5.0.1"],\
-          ["@es-joy/jsdoccomment", "npm:1.2.4"],\
+          ["@es-joy/jsdoccomment", "npm:1.2.7"],\
           ["@es-joy/resolve.exports", "npm:1.2.0"],\
           ["@types/eslint", null],\
           ["@types/typescript", null],\
@@ -12234,7 +12234,7 @@ const RAW_RUNTIME_STATE =
           ["debug", "virtual:53b03685198fc42e151273986ab59fc54672c8a3705b415fe0d8587786c0425b989a937ea2924737dbf624b0478c317d0d8491eff4e8ab0d4ff34a581ac4d7d0#npm:4.4.3"],\
           ["escape-string-regexp", "npm:5.0.0"],\
           ["eslint", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:10.16.0"],\
-          ["eslint-plugin-jsdoc", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:65.6.3"],\
+          ["eslint-plugin-jsdoc", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:65.8.0"],\
           ["espree", "npm:11.2.0"],\
           ["esquery", "npm:1.7.0"],\
           ["html-entities", "npm:2.6.0"],\
@@ -15015,6 +15015,14 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@types/estree", "npm:1.0.9"],\
           ["jsdoc-type-pratt-parser", "npm:9.5.0"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:9.5.1", {\
+        "packageLocation": "./.yarn/cache/jsdoc-type-pratt-parser-npm-9.5.1-9d40748721-e7c92c0ac4.zip/node_modules/jsdoc-type-pratt-parser/",\
+        "packageDependencies": [\
+          ["@types/estree", "npm:1.0.9"],\
+          ["jsdoc-type-pratt-parser", "npm:9.5.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -17811,7 +17819,7 @@ const RAW_RUNTIME_STATE =
           ["dotenv", "npm:18.0.10"],\
           ["eslint", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:10.16.0"],\
           ["eslint-plugin-import", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:2.32.0"],\
-          ["eslint-plugin-jsdoc", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:65.6.3"],\
+          ["eslint-plugin-jsdoc", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:65.8.0"],\
           ["eslint-plugin-unused-imports", "virtual:af0fe2b029c109ee83b704965f2ae51002f22a61f8eec26966472959aa3501d5386aaf75824205e3c08255249fca4763c12c942991ba0a945b06d028d4866e8e#npm:4.4.1"],\
           ["globals", "npm:17.15.0"],\
           ["jiti", "npm:2.7.0"],\
